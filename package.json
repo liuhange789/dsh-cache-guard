@@ -1,5 +1,5 @@
 {
-  "name": "dsh-prompt-cache-guard",
+  "name": "@liuhange/dsh-prompt-cache-guard",
   "version": "0.1.1",
   "description": "DSH 缓存健康度守卫与省钱教练",
   "type": "module",
@@ -16,7 +16,9 @@
     "host/dist",
     "host/package.json",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "client/dist",
+    "client/package.json"
   ],
   "workspaces": [
     "host"
@@ -43,6 +45,13 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
     }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
   }
 }

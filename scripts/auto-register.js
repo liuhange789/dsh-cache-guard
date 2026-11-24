@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, symlinkSync, lstatSync, readlinkSync, rmSync, cp
 import { join, resolve, dirname } from 'node:path';
 import { homedir, platform } from 'node:os';
 
-const PLUGIN_NAME = 'dsh-cache-guard';
+const PLUGIN_NAME = '@liuhange/dsh-prompt-cache-guard';
 const PROJECT_ROOT = resolve(dirname(new URL(import.meta.url).pathname.replace(/^\//, '')), '..');
 
 const DSH_PLUGIN_DIRS = [
@@ -59,7 +59,7 @@ function registerPlugin() {
     console.log(`\n✅ Plugin "${PLUGIN_NAME}" registered successfully at: ${target}`);
     console.log('\nNext steps:');
     console.log('  1. Restart DSH: dsh web');
-    console.log('  2. Open DSH settings and verify dsh-cache-guard is enabled');
+    console.log('  2. Open DSH settings and verify @liuhange/dsh-prompt-cache-guard is enabled');
     console.log('  3. Trigger a toolset change or long tool chain to see the yellow/PTC hint');
   } catch (err) {
     console.error(`\n❌ Failed to register plugin: ${err.message}`);

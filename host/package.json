@@ -1,5 +1,5 @@
 {
-  "name": "dsh-cache-guard-host",
+  "name": "@liuhange/dsh-prompt-cache-guard-host",
   "version": "0.1.1",
   "description": "DSH 缓存健康度守卫 - Host 侧",
   "type": "module",
@@ -20,6 +20,13 @@
   "dsh": {
     "bundle": {
       "patch": "../cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
     }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
   }
 }

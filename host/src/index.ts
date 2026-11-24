@@ -16,6 +16,7 @@ import { createNoneSignal } from './model/healthSignal.ts';
 import { configSchema } from './config/schema.ts';
 
 /** 只依赖 tools：信号通过 cache_guard_health / cache_guard_config 两个工具对外提供。 */
+export const name = '@liuhange/dsh-prompt-cache-guard';
 export const inject = ['tools'] as const;
 
 /**

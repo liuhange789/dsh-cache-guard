@@ -1,6 +1,7 @@
 import type { DshHostContext, Disposer } from './types/dshContext.ts';
 import { configSchema } from './config/schema.ts';
 /** 只依赖 tools：信号通过 cache_guard_health / cache_guard_config 两个工具对外提供。 */
+export declare const name = "@liuhange/dsh-prompt-cache-guard";
 export declare const inject: readonly ["tools"];
 /**
  * 插件入口。

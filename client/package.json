@@ -1,6 +1,6 @@
 {
-  "name": "dsh-cache-guard-client",
-  "version": "0.1.0",
+  "name": "@liuhange/dsh-prompt-cache-guard-client",
+  "version": "0.1.1",
   "description": "DSH 缓存健康度守卫 - Client 侧",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,6 +20,13 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
     }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
   }
 }
