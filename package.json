@@ -1,6 +1,6 @@
 {
   "name": "@liuhange/dsh-prompt-cache-guard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DSH 缓存健康度守卫与省钱教练",
   "type": "module",
   "main": "./host/dist/index.js",
